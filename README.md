@@ -17,7 +17,7 @@
   <a href="https://github.com/abdelazizsarsour?tab=repositories" target="_blank">
     <img src="https://img.shields.io/badge/Repositories-00758F?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
+  <a href="mailto:a.nasser12344321@gmail.com">
     <img src="https://img.shields.io/badge/Email-2EA44F?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
