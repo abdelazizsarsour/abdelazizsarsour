@@ -1,0 +1,29 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="arduinoPiGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00979D" />
+      <stop offset="100%" stop-color="#2EA44F" />
+    </linearGradient>
+  </defs>
+
+  
+  <path d="M0,0 L1200,0 L1200,165 C960,220 760,125 500,175 C280,215 120,145 0,180 Z" fill="url(#arduinoPiGrad)" />
+
+  
+  <circle cx="95" cy="52" r="4" fill="#ffffff" fill-opacity="0.25" />
+  <circle cx="135" cy="52" r="4" fill="#ffffff" fill-opacity="0.25" />
+  <line x1="99" y1="52" x2="131" y2="52" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2" />
+  <circle cx="1105" cy="115" r="4" fill="#ffffff" fill-opacity="0.25" />
+  <circle cx="1065" cy="115" r="4" fill="#ffffff" fill-opacity="0.25" />
+  <line x1="1069" y1="115" x2="1101" y2="115" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2" />
+
+  
+  <text x="50%" y="85" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="0.5">
+    Abdelaziz Sarsour
+  </text>
+
+  
+  <text x="50%" y="128" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" fill-opacity="0.92" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" letter-spacing="0.3">
+    Mechatronics Engineering @ UJ  |  Robotics &amp; Embedded Systems
+  </text>
+</svg>
