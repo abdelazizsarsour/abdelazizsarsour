@@ -1,4 +1,3 @@
-<!-- Header Banner (Arduino Teal & Raspberry Pi Green Gradient) -->
 <div align="center">
   <img src="./header.svg" width="100%" alt="Abdelaziz Sarsour Banner" />
 </div>
@@ -6,7 +5,7 @@
 <!-- Typing Intro -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00979D&center=true&vCenter=true&width=680&lines=Mechatronics+Engineering+Student+%40+University+of+Jordan;Technical+Team+Leader+%40+IEEE+RAS+UJ;Social+Media+Team+Leader+%40+IEEE+CS+UJ;Research+Team+Member+%40+AEE+UJ;Robotics%2C+Embedded+Systems+%26+Computer+Vision" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00979D&center=true&vCenter=true&width=650&lines=Mechatronics+Engineering+%40+University+of+Jordan;Robotics+%26+Embedded+Systems;Arduino+%26+Raspberry+Pi+Prototyping;3D+CAD+Modeling+%26+Computer+Vision" alt="Typing SVG" />
   </a>
 </p>
 
@@ -18,7 +17,7 @@
   <a href="https://github.com/abdelazizsarsour?tab=repositories" target="_blank">
     <img src="https://img.shields.io/badge/Repositories-00758F?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="mailto:a.nasser12344321@gmail.com">
+  <a href="mailto:YOUR_EMAIL@example.com">
     <img src="https://img.shields.io/badge/Email-2EA44F?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
@@ -26,11 +25,7 @@
 ---
 
 ### About Me
-Mechatronics Engineering undergraduate at the **University of Jordan** (Amman, Jordan), focused on embedded systems, robotics, sensor integration, and 3D CAD prototyping.
-
-- **Technical Team Leader @ IEEE RAS UJ:** Leading technical workshops, instructing hands-on courses in Arduino fundamentals and applied robotics, and programming competition robots.
-- **Social Media Team Leader @ IEEE CS UJ:** Directing visual design initiatives and digital community outreach.
-- **Research Team Member @ AEE UJ:** Contributing to student engineering research with the Association of Energy Engineers chapter.
+Mechatronics Engineering undergraduate at the **University of Jordan**, working on embedded systems, robotics, sensor integration, and 3D CAD prototyping.
 
 ---
 
@@ -58,21 +53,7 @@ Mechatronics Engineering undergraduate at the **University of Jordan** (Amman, J
 
 ---
 
-### Training & Technical Highlights
-- **Instructor — Arduino Fundamentals & Applied Robotics:** Co-led a 2-day hands-on course with IEEE RAS UJ covering microcontroller architecture, digital/analog logic, sensor integration, and a Smart Radar build.
-- **3D Modeling for 3D Printing & Laser Cutting on Fusion 360:** Certified in CAD modeling for rapid prototyping and manufacturing (Packt).
-- **Arduino Microcontrollers 101 (Prime Excellent):** Completed 21 hours of intensive embedded logic and hardware training at the National Institute for Robotics and Technology (NIRT).
-- **Biomedical Electronics & Prosthetics:** Hands-on experience acquiring ECG and optical pulse oximetry ($\text{SpO}_2$) signals and controlling servo-driven prosthetic mechanisms (MCC Robotics).
-
----
-
 ### GitHub Analytics
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=abdelazizsarsour&show_icons=true&title_color=00979D&icon_color=2EA44F&text_color=c9d1d9&bg_color=0d1117&border_color=00979D" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdelazizsarsour&layout=compact&title_color=00979D&text_color=c9d1d9&bg_color=0d1117&border_color=2EA44F" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdelazizsarsour&theme=dark&ring=00979D&fire=2EA44F&currStreakLabel=00979D&border=2EA44F&background=0D1117" />
-</div>
+  <img height="165em" src="
