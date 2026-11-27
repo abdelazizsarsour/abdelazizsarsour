@@ -36,7 +36,6 @@ Mechatronics Engineering undergraduate at the **University of Jordan**, working 
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-2EA44F?style=for-the-badge&logo=Raspberry-Pi&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-2E8B57?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-008080?style=for-the-badge&logo=opencv&logoColor=white)
 
 #### CAD & Visual Design
 ![Fusion 360](https://img.shields.io/badge/Fusion%20360-008B8B?style=for-the-badge&logo=autodesk&logoColor=white)
