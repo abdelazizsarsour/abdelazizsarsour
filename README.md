@@ -1,6 +1,6 @@
 <!-- Header Banner (Arduino Teal & Raspberry Pi Green Gradient) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00979D,100:2EA44F&height=200&section=header&text=Abdelaziz%20Sarsour&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Mechatronics%20Engineering%20%40%20UJ%20%7C%20Robotics%20%26%20Embedded%20Systems&descAlignY=58&descSize=16" width="100%" />
+  <img src="./header.svg" width="100%" alt="Abdelaziz Sarsour Banner" />
 </div>
 
 <!-- Typing Intro -->
@@ -18,7 +18,7 @@
   <a href="https://github.com/abdelazizsarsour?tab=repositories" target="_blank">
     <img src="https://img.shields.io/badge/Repositories-00758F?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
+  <a href="mailto:a.nasser12344321@gmail.com">
     <img src="https://img.shields.io/badge/Email-2EA44F?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
